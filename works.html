@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Works — Ruskin Bond Literary Portfolio</title>
+  <meta name="description" content="Selected novels, short story collections, children's books, and memoirs by Ruskin Bond." />
+  <meta property="og:title" content="Works — Ruskin Bond" />
+  <meta property="og:description" content="Selected novels, short story collections, children's books, and memoirs by Ruskin Bond." />
+  <meta property="og:image" content="assets/ruskin-bond-header.jpg" />
+  <link rel="icon" href="assets/ruskin-bond-header.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <a class="brand-lockup" href="index.html">
+          <span class="header-portrait-frame">
+            <img
+              class="header-portrait"
+              src="assets/ruskin-bond-header.jpg"
+              alt="Portrait of Ruskin Bond"
+              width="68"
+              height="68"
+              fetchpriority="high"
+            />
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">Ruskin Bond</span>
+            <span class="brand-subtitle">Chronicler of Dehra, Landour &amp; the Garhwal Hills</span>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="works.html" aria-current="page">Works</a></li>
+          <li><a class="nav-link" href="mussoorie.html">Mussoorie &amp; Themes</a></li>
+          <li><a class="nav-link" href="awards.html">Awards &amp; Honors</a></li>
+          <li><a class="nav-link" href="sources.html">Sources</a></li>
+        </ul>
+      </nav>
+
+      <div class="page-banner">
+        <h1 class="page-title">Selected Works</h1>
+        <p class="page-lead">
+          From coming-of-age novels set in Dehra to ghost stories, nature journals, and beloved children’s tales.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="section" aria-label="Works Catalogue">
+
+      <div class="filter-bar">
+        <div class="filter-pills" role="group" aria-label="Filter works by category">
+          <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-pill" type="button" data-filter="novel" aria-pressed="false">Novels &amp; Novellas</button>
+          <button class="filter-pill" type="button" data-filter="stories" aria-pressed="false">Short Stories</button>
+          <button class="filter-pill" type="button" data-filter="children" aria-pressed="false">Children’s</button>
+          <button class="filter-pill" type="button" data-filter="memoir" aria-pressed="false">Memoirs &amp; Essays</button>
+        </div>
+
+        <div class="works-search-wrap">
+          <button
+            id="works-search-toggle"
+            class="search-icon-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="works-search"
+            aria-label="Search works"
+            title="Search works"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+          <input
+            id="works-search"
+            class="search-input"
+            type="search"
+            placeholder="Search..."
+            aria-label="Search works"
+            hidden
+          />
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <article class="card work-card" data-category="novel">
+          <div class="work-card-head">
+            <div>
+              <div class="card-meta">Novel · 1956</div>
+              <h3 class="card-title">The Room on the Roof</h3>
+            </div>
+            <button class="work-explore-btn" type="button" aria-expanded="false" aria-label="Explore description for The Room on the Roof" title="Explore">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+          </div>
+          <p class="work-desc" hidden>Written when Bond was seventeen, this coming-of-age classic follows Rusty, an orphaned boy finding friendship and freedom in Dehradun.</p>
+        </article>
+
+        <article class="card work-card" data-category="children">
+          <div class="work-card-head">
+            <div>
+              <div class="card-meta">Children’s Novella · 1974</div>
+              <h3 class="card-title">The Blue Umbrella</h3>
+            </div>
+            <button class="work-explore-btn" type="button" aria-expanded="false" aria-label="Explore description for The Blue Umbrella" title="Explore">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+          </div>
+          <p class="work-desc" hidden>A tender Garhwal village tale about young Binya’s prized silk umbrella, envy, generosity, and quiet redemption.</p>
+        </article>
+
+        <article class="card work-card" data-category="stories">
+          <div class="work-card-head">
+            <div>
+              <div class="card-meta">Short Stories · 1991</div>
+              <h3 class="card-title">Our Trees Still Grow in Dehra</h3>
+            </div>
+            <button class="work-explore-btn" type="button" aria-expanded="false" aria-label="Explore description for Our Trees Still Grow in Dehra" title="Explore">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+          </div>
+          <p class="work-desc" hidden>Winner of the Sahitya Akademi Award, weaving semi-autobiographical memories of Dehra’s trees, elders, and vanished seasons.</p>
+        </article>
+
+        <article class="card work-card" data-category="novel">
+          <div class="work-card-head">
+            <div>
+              <div class="card-meta">Novella · 1978</div>
+              <h3 class="card-title">A Flight of Pigeons</h3>
+            </div>
+            <button class="work-explore-btn" type="button" aria-expanded="false" aria-label="Explore description for A Flight of Pigeons" title="Explore">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+          </div>
+          <p class="work-desc" hidden>Set during the 1857 uprising in Shahjahanpur, portraying human resilience and quiet shelter amid historical upheaval.</p>
+        </article>
+
+        <article class="card work-card" data-category="stories">
+          <div class="work-card-head">
+            <div>
+              <div class="card-meta">Short Stories · 1989</div>
+              <h3 class="card-title">Time Stops at Shamli</h3>
+            </div>
+            <button class="work-explore-btn" type="button" aria-expanded="false" aria-label="Explore description for Time Stops at Shamli" title="Explore">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+          </div>
+          <p class="work-desc" hidden>Vignettes of sleepy railway junctions, eccentric travelers, and fleeting encounters across northern India.</p>
+        </article>
+
+        <article class="card work-card" data-category="memoir">
+          <div class="work-card-head">
+            <div>
+              <div class="card-meta">Memoir &amp; Essays · 1993</div>
+              <h3 class="card-title">Rain in the Mountains</h3>
+            </div>
+            <button class="work-explore-btn" type="button" aria-expanded="false" aria-label="Explore description for Rain in the Mountains" title="Explore">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+          </div>
+          <p class="work-desc" hidden>A lyrical almanac of Mussoorie’s monsoons, oak forests, birdsong, and solitary walks along mountain ridges.</p>
+        </article>
+
+        <article class="card work-card" data-category="children">
+          <div class="work-card-head">
+            <div>
+              <div class="card-meta">Children’s Fiction · 1979</div>
+              <h3 class="card-title">Angry River</h3>
+            </div>
+            <button class="work-explore-btn" type="button" aria-expanded="false" aria-label="Explore description for Angry River" title="Explore">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+          </div>
+          <p class="work-desc" hidden>Sita’s courageous survival on a tiny river island during a monsoon flood, celebrating resilience and kindness.</p>
+        </article>
+
+        <article class="card work-card" data-category="novel">
+          <div class="work-card-head">
+            <div>
+              <div class="card-meta">Novel · 1994</div>
+              <h3 class="card-title">Delhi Is Not Far</h3>
+            </div>
+            <button class="work-explore-btn" type="button" aria-expanded="false" aria-label="Explore description for Delhi Is Not Far" title="Explore">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+          </div>
+          <p class="work-desc" hidden>A wistful portrait of Pipalnagar—a small town of dreamers, barbers, poets, and unhurried afternoons.</p>
+        </article>
+
+        <article class="card work-card" data-category="memoir">
+          <div class="work-card-head">
+            <div>
+              <div class="card-meta">Journal · 2002</div>
+              <h3 class="card-title">Landour Days</h3>
+            </div>
+            <button class="work-explore-btn" type="button" aria-expanded="false" aria-label="Explore description for Landour Days" title="Explore">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+          </div>
+          <p class="work-desc" hidden>Intimate diary entries from Ivy Cottage reflecting on aging, neighbors, reading, and the changing seasons of the hills.</p>
+        </article>
+      </div>
+
+      <div id="works-empty" class="empty-state" hidden>
+        No works matched your current filter or search. Try clearing the search box or selecting “All”.
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Developed by <a href="https://dypcoeiincubationcentre.com/" target="_blank" rel="noopener noreferrer">DYPCOEI Incubation center</a> | Shravani Raut</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
